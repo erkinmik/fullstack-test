@@ -1,0 +1,71 @@
+body { background: #f8f9fa; }
+
+.comment-card { border-left: 4px solid #6c757d; }
+.comment-meta { font-size: .875rem; color: #6c757d; }
+.comment-text { white-space: pre-wrap; word-break: break-word; }
+.toolbar .form-control, .toolbar .custom-select { min-width: 160px; }
+
+@media (max-width: 575.98px) {
+  .toolbar .form-control, .toolbar .custom-select { min-width: 100%; }
+}
+
+.btn-primary {
+  background-color: #6c757d;
+  border-color: #6c757d;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #5a6268;
+  border-color: #545b62;
+}
+
+.page-link {
+  color: #6c757d;
+}
+.page-link:hover,
+.page-link:focus {
+  color: #5a6268;
+}
+.page-item.active .page-link {
+  background-color: #6c757d;
+  border-color: #6c757d;
+  color: #fff;
+}
+
+#loadingOverlay {
+  display: none;
+}
+#loadingOverlay.is-active {
+  display: flex;
+}
+
+.pointer-events-none {
+  pointer-events: none;
+}
+body {
+    background: #f8f9fa;
+}
+
+.comment-card {
+    border-left: 4px solid #6c757d;
+}
+
+.comment-meta {
+    font-size: .875rem;
+    color: #6c757d;
+}
+
+.comment-text {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.toolbar .form-control, .toolbar .custom-select {
+    min-width: 160px;
+}
+
+@media (max-width: 575.98px) {
+    .toolbar .form-control, .toolbar .custom-select {
+        min-width: 100%;
+    }
+}
